@@ -79,13 +79,15 @@ WeatherApp/
  
 ## Tampilan Aplikasi
  
+<p align="center">
   <img src="Screenshots/Tampilan-WeatherApp.jpeg" alt="Tampilan utama" width="260" />
   &nbsp;&nbsp;
   <img src="Screenshots/Pencarian-WeatherApp.jpeg" alt="Pencarian kota" width="260" />
+</p>
  
 <p align="center">Tampilan utama (kiri) dan hasil pencarian kota (kanan)</p>
  
-## Penulis
+## Pembuat
  
 Nama : Rois Abdul Fatah  
 Program Studi : Teknik Informatika  
