@@ -41,7 +41,7 @@ WeatherApp/
 1. Pastikan Node.js LTS sudah terpasang.
 2. Clone repositori dan masuk ke folder proyek:
    ```
-   git clone https://github.com/USERNAME/WeatherApp.git
+   git clone https://github.com/RoisAbdulFatah/WeatherApp.git
    cd WeatherApp
    ```
 3. Install dependensi:
@@ -79,11 +79,14 @@ WeatherApp/
  
 ## Tampilan Aplikasi
  
-Tambahkan screenshot di sini.
+  <img src="Screenshots/Tampilan-WeatherApp.jpeg" alt="Tampilan utama" width="260" />
+  &nbsp;&nbsp;
+  <img src="Screenshots/Pencarian-WeatherApp.jpeg" alt="Pencarian kota" width="260" />
+ 
+<p align="center">Tampilan utama (kiri) dan hasil pencarian kota (kanan)</p>
  
 ## Penulis
  
-Nama : Rois Abdul Fatah
-Program Studi : Teknik Informatika
+Nama : Rois Abdul Fatah  
+Program Studi : Teknik Informatika  
 Universitas : Universitas Langlangbuana
- 
